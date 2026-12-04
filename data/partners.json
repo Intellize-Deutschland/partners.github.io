@@ -13,47 +13,17 @@
       "title": "Luftbild & Vermessung",
       "text": "Drohnenflüge und Luftbildaufnahmen für Baufortschrittsdokumentation, Geländevermessung und 3D-Visualisierung in ganz Bayern."
     },
-    "studio-rotstich": {
-      "name": "Studio Rotstich",
-      "url": "https://studio-rotstich.de",
-      "title": "Grafik & Illustration",
-      "text": "Grafikdesign, Illustration und brand Entwicklung in ganz Deutschland."
-    },
     "fehr-gartenbau": {
       "name": "Fehr Gartenbau",
       "url": "https://fehr-gartenbau.de",
       "title": "Garten- & Landschaftsbau",
       "text": "Meisterbetrieb für Garten- und Landschaftsbau in Oberstdorf mit über 40 Jahren Erfahrung — von der Beratung über die Planung bis zur Umsetzung individueller Freiraumgestaltung."
     },
-    "bauberatung-fehr": {
-      "name": "Bauberatung Fehr",
-      "url": "https://bauberatung-fehr.de",
-      "title": "Bauleitung, Bauplanung & Sanierung",
-      "text": "Bauberatung und Baubegleitung aus Sonthofen — alles aus einer Hand: Bauleitung, Bauplanung, Aufmaß und Sanierung. Geführt von Bautechniker Jonas Fehr."
-    },
     "abels-abbruch": {
       "name": "Abels Abbruch",
       "url": "https://abels-abbruch.de",
       "title": "Abbruch, Entkernung & Rückbau",
       "text": "Professioneller Abbruch, Entkernung und Rückbau für private und gewerbliche Kunden — deutschlandweit, mit moderner Technik und langjähriger Erfahrung."
-    },
-    "abels-brandschutztueren": {
-      "name": "Abels Brandschutztüren",
-      "url": "https://abels-brandschutztueren.com",
-      "title": "Baulicher Brandschutz",
-      "text": "Fachbetrieb für baulichen Brandschutz: Einbau, Nachrüstung und Wartung von Brandschutztüren (T30, T60, T90), Abschottungen, Brandschutztoren und Feststellanlagen."
-    },
-    "schluesseldienst-allgaeu": {
-      "name": "Schlüsseldienst Allgäu",
-      "url": "https://schluesseldienst-allgaeu.de",
-      "title": "Schlüsseldienst & Sicherheitstechnik",
-      "text": "Familienbetrieb aus Immenstadt mit 24/7-Notdienst im gesamten Allgäu: Türöffnungen, Schlosswechsel, Schließanlagen sowie Beratung und Einbau moderner Einbruchschutz- und Sicherheitstechnik."
-    },
-    "notdienststation": {
-      "name": "Notdienststation",
-      "url": "https://notdienststation.de",
-      "title": "KFZ- & Schlüssel-Notdienst",
-      "text": "Rund-um-die-Uhr-Notdienst mit zwei Sparten: KFZ-Abschleppdienst bei Pannen und technischen Defekten sowie Schlüsseldienst bei Aussperrungen und Schlossreparaturen."
     },
     "schluesseldinest-niederbayern": {
       "name": "schluesseldinest-niederbayern",
@@ -66,6 +36,12 @@
       "url": "https://deggendorf-schlüsseldienst.de",
       "title": "Schlüsseldienst in Deggendorf",
       "text": "Türöffnung, Autoöffnung & Mehr in Deggendorf & Umgebung"
+    },
+    "immo-we": {
+      "name": "immo-we",
+      "url": "https://we-immobilie.de",
+      "title": "Der modernste Immobilienmarkler Deggendorf",
+      "text": "360 Grad Touren, Drohnenaufnahmen, Digitaler Workflow. KI gestüzt und jederzeit auf dem neusten Stand der Technik"
     }
   },
   "websites": {
@@ -81,9 +57,7 @@
     },
     "abels-brandschutz": {
       "overrides": {},
-      "disabled": [
-        "abels-brandschutztueren"
-      ]
+      "disabled": []
     },
     "abels-abbruch": {
       "overrides": {},
@@ -109,15 +83,11 @@
           "title": "KI Implementierung, Website Design, Automatisierung"
         }
       },
-      "disabled": [
-        "bauberatung-fehr"
-      ]
+      "disabled": []
     },
     "studio-rotstich": {
       "overrides": {},
-      "disabled": [
-        "studio-rotstich"
-      ]
+      "disabled": []
     }
   }
 }
